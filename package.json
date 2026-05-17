@@ -1,18 +1,15 @@
 {
-  "name": "stl-repair",
+  "name": "stl-repair-mac",
   "version": "1.0.0",
   "private": true,
   "scripts": {
     "dev": "concurrently -n api,ui -c blue,green \"npm run dev:backend\" \"npm run dev:frontend\"",
-    "dev:backend": "cd backend && ..\\scripts\\run-backend.ps1",
-    "dev:frontend": "cd frontend && npm run dev",
+    "dev:backend": "bash scripts/run-backend.sh",
+    "dev:frontend": "bash scripts/run-frontend.sh",
     "build:frontend": "cd frontend && npm run build",
-    "tauri": "tauri",
-    "tauri:dev": "tauri dev",
-    "tauri:build": "tauri build"
+    "start": "bash scripts/start-app.sh"
   },
   "devDependencies": {
-    "@tauri-apps/cli": "^2.1.0",
     "concurrently": "^9.1.0"
   }
 }

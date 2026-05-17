@@ -2,6 +2,23 @@
 
 Repository: **https://github.com/mloniello/stlrepair-mac**
 
+## First-time publish
+
+1. Create an empty repo on GitHub named `stlrepair-mac` (no README/license — this repo already has them).
+2. Authenticate: `gh auth login` (or use HTTPS with a personal access token).
+3. From the project root:
+
+```bash
+git remote add origin https://github.com/mloniello/stlrepair-mac.git
+git push -u origin main
+```
+
+Or create and push in one step:
+
+```bash
+gh repo create mloniello/stlrepair-mac --public --source=. --remote=origin --push
+```
+
 ## Push updates
 
 ```bash
