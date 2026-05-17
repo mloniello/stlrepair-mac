@@ -1,0 +1,11 @@
+fastapi>=0.115.0
+uvicorn[standard]>=0.32.0
+python-multipart>=0.0.12
+pydantic>=2.9.0
+pydantic-settings>=2.6.0
+trimesh>=4.4.0
+numpy>=1.26.0
+pymeshfix>=0.17.0
+aiofiles>=24.1.0
+# Open3D wheels: Python 3.9–3.12 on Windows. Skipped automatically on 3.13+.
+open3d>=0.18.0; python_version >= "3.9" and python_version < "3.13"

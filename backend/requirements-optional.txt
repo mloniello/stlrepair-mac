@@ -1,0 +1,3 @@
+# Install manually if your Python version has Open3D wheels (3.9–3.12):
+#   pip install open3d>=0.18.0
+open3d>=0.18.0
